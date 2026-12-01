@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T02:01:48.343Z",
+  "updated_at": "2026-12-01T17:26:47.475306+00:00",
   "reports": [
     {
       "id": "2026-12-01-global",
@@ -203,16 +203,6 @@
       "updated_at": "2026-11-18T00:33:05Z"
     },
     {
-      "id": "2026-11-17-premarket",
-      "date": "2026-11-17",
-      "category": "premarket",
-      "title": "2026-11-17 美股半导体盘前预警｜出口管制、LITE反弹与NVDA财报",
-      "summary": "11月17日盘前LITE媒体快照约涨8.2%，美国AI芯片出口限制、NVDA今晚财报、MRVL/LITE交易进展与报价核查限制。",
-      "archive_status": "partial",
-      "url": "reports/2026/11/2026-11-17-premarket.html",
-      "updated_at": "2026-11-17T14:02:00.911Z"
-    },
-    {
       "id": "2026-11-17-global",
       "date": "2026-11-17",
       "category": "global",
@@ -231,16 +221,6 @@
       "archive_status": "partial",
       "url": "reports/2026/11/2026-11-17-semiconductor.html",
       "updated_at": "2026-11-17T00:28:48.143Z"
-    },
-    {
-      "id": "2026-11-16-premarket",
-      "date": "2026-11-16",
-      "category": "premarket",
-      "title": "2026-11-16 美股半导体盘前预警｜补传重建版",
-      "summary": "AI半导体盘前承压、NVIDIA管理层及11月17日财报、SK海力士供应链投资和MRVL/LITE并购观察；包含历史媒体快照与来源核查限制。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-16-premarket.html",
-      "updated_at": "2026-11-16T15:03:21.940Z"
     },
     {
       "id": "2026-11-16-global",
@@ -283,16 +263,6 @@
       "updated_at": "2026-11-14T08:33:43+08:00"
     },
     {
-      "id": "2026-11-13-premarket",
-      "date": "2026-11-13",
-      "category": "premarket",
-      "title": "2026-11-13 美股半导体盘前预警｜Cerebras业绩与NVDA管理层风险",
-      "summary": "Cerebras财报后盘前涨逾14%，Reuters报道NVDA盘前反弹约2.6%；AMAT财报、出口管制及MRVL/LITE跟踪，13只统一报价未核实。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-13-premarket.html",
-      "updated_at": "2026-11-13T22:03:28+08:00"
-    },
-    {
       "id": "2026-11-13-global",
       "date": "2026-11-13",
       "category": "global",
@@ -311,16 +281,6 @@
       "archive_status": "complete",
       "url": "reports/2026/11/2026-11-13-semiconductor.html",
       "updated_at": "2026-11-13T08:30:00+08:00"
-    },
-    {
-      "id": "2026-11-12-premarket",
-      "date": "2026-11-12",
-      "category": "premarket",
-      "title": "2026-11-12 美股半导体盘前预警｜NVDA盘前下跌与AMAT财报",
-      "summary": "NVDA盘前约跌7.7%–7.8%；Nebius交付延期、鸿海AI服务器展望与AMAT盘后财报。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-12-premarket.html",
-      "updated_at": "2026-11-12T21:58:14+08:00"
     },
     {
       "id": "2026-11-12-global",
@@ -343,16 +303,6 @@
       "updated_at": "2026-11-12T08:28:07+08:00"
     },
     {
-      "id": "2026-11-11-premarket",
-      "date": "2026-11-11",
-      "category": "premarket",
-      "title": "2026-11-11 美股半导体盘前预警｜CoreWeave带动MRVL、MU反弹",
-      "summary": "Reuters盘前快照MRVL+9.1%、MU+7.4%；CoreWeave业绩缓解AI融资担忧，利率与MRVL/LITE并购风险仍在。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-11-premarket.html",
-      "updated_at": "2026-11-11T22:00:00+08:00"
-    },
-    {
       "id": "2026-11-11-global",
       "date": "2026-11-11",
       "category": "global",
@@ -373,16 +323,6 @@
       "updated_at": "2026-11-11T08:25:39+08:00"
     },
     {
-      "id": "2026-11-10-premarket",
-      "date": "2026-11-10",
-      "category": "premarket",
-      "title": "2026-11-10 美股半导体盘前预警｜CPI超预期与AI估值风险",
-      "summary": "美国10月CPI超预期，Reuters 08:32 EST纳指100期货−0.92%；富国银行上调AI基础设施观点至中性；13只个股盘前报价无法完整核实。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-10-premarket.html",
-      "updated_at": "2026-11-10T21:57:22+08:00"
-    },
-    {
       "id": "2026-11-10-global",
       "date": "2026-11-10",
       "category": "global",
@@ -401,16 +341,6 @@
       "archive_status": "complete",
       "url": "reports/2026/11/2026-11-10-semiconductor.html",
       "updated_at": "2026-11-10T08:30:28+08:00"
-    },
-    {
-      "id": "2026-11-09-premarket",
-      "date": "2026-11-09",
-      "category": "premarket",
-      "title": "2026-11-09 美股半导体盘前预警｜英伟达独立调查与盘前异动",
-      "summary": "NVIDIA董事会启动独立调查，Reuters盘前快照NVDA跌约5%；其他12只统一报价未核实，关注AI资本开支与MRVL/LITE并购。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-09-premarket.html",
-      "updated_at": "2026-11-09T22:24:35+08:00"
     },
     {
       "id": "2026-11-09-global",
@@ -443,16 +373,6 @@
       "updated_at": "2026-11-07T08:56:24+08:00"
     },
     {
-      "id": "2026-11-06-premarket",
-      "date": "2026-11-06",
-      "category": "premarket",
-      "title": "2026-11-06 美股半导体盘前预警｜非农后芯片反弹与风险",
-      "summary": "08:31 EST Reuters纳指100期货+1.37%；10月非农16.5万人超预期，芯片盘前反弹但13只个股统一报价未核实；MRVL/LITE并购跟踪。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-06-premarket.html",
-      "updated_at": "2026-11-06T21:58:00+08:00"
-    },
-    {
       "id": "2026-11-06-global",
       "date": "2026-11-06",
       "category": "global",
@@ -473,16 +393,6 @@
       "updated_at": "2026-11-06T08:25:37+08:00"
     },
     {
-      "id": "2026-11-05-premarket",
-      "date": "2026-11-05",
-      "category": "premarket",
-      "title": "2026-11-05 美股半导体盘前预警｜高通财报后盘前大跌",
-      "summary": "QCOM财报后盘前跌约9%，Arm季度营收增长27%；AI数据中心政策风险与MRVL/LITE并购审批观察。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-05-premarket.html",
-      "updated_at": "2026-11-05T21:57:00+08:00"
-    },
-    {
       "id": "2026-11-05-global",
       "date": "2026-11-05",
       "category": "global",
@@ -501,16 +411,6 @@
       "archive_status": "complete",
       "url": "reports/2026/11/2026-11-05-semiconductor.html",
       "updated_at": "2026-11-05T08:28:00+08:00"
-    },
-    {
-      "id": "2026-11-04-premarket",
-      "date": "2026-11-04",
-      "category": "premarket",
-      "title": "2026-11-04 美股半导体盘前预警｜AMD盘前上涨、Qualcomm与SpaceX合作",
-      "summary": "AMD Q3数据中心收入同比增长97%，Reuters盘前报道涨7.3%；高通SpaceX合作，今晚QCOM与ARM双财报；MRVL/LITE并购风险持续。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-04-premarket.html",
-      "updated_at": "2026-11-04T22:00:00+08:00"
     },
     {
       "id": "2026-11-04-global",
@@ -551,16 +451,6 @@
       "archive_status": "complete",
       "url": "reports/2026/11/2026-11-03-semiconductor.html",
       "updated_at": "2026-11-03-mobile-layout-v2"
-    },
-    {
-      "id": "2026-11-03-premarket",
-      "date": "2026-11-03",
-      "category": "premarket",
-      "title": "2026-11-03 美股半导体盘前预警｜AMD财报与AI芯片反弹",
-      "summary": "AMD今晚盘后财报、onsemi AI数据中心业务增长及半导体盘前反弹；报价时点限制明确标注。",
-      "archive_status": "complete",
-      "url": "reports/2026/11/2026-11-03-premarket.html",
-      "updated_at": "2026-11-03T22:11:38+08:00"
     },
     {
       "id": "2026-11-07-semiconductor",
