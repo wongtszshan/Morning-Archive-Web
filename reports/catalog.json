@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28T04:34:04.237Z",
+  "updated_at": "2026-12-01T02:01:48.343Z",
   "reports": [
+    {
+      "id": "2026-12-01-global",
+      "date": "2026-12-01",
+      "category": "global",
+      "title": "2026-12-01 每日全球新闻早报（补报·部分核实）",
+      "summary": "欧美芯片出口管制分歧、中国机器人出口监管、OpenAI版权管辖、11月中国PMI与AI素养框架。",
+      "archive_status": "partial",
+      "url": "reports/2026/12/2026-12-01-global.html",
+      "updated_at": "2026-12-01T02:01:48.343Z"
+    },
     {
       "id": "2026-11-28-global",
       "date": "2026-11-28",
