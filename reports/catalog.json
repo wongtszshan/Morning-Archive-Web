@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:26:38.460Z",
+  "updated_at": "2026-12-02T00:58:12.271Z",
   "reports": [
+    {
+      "id": "2026-12-02-global",
+      "date": "2026-12-02",
+      "category": "global",
+      "title": "2026-12-02 每日全球新闻早报",
+      "summary": "美股反弹、美满财报、英国制造业及A股回调；部分核实。",
+      "archive_status": "partial",
+      "url": "reports/2026/12/2026-12-02-global.html",
+      "updated_at": "2026-12-02T00:58:12.271Z"
+    },
     {
       "id": "2026-12-02-semiconductor",
       "date": "2026-12-02",
