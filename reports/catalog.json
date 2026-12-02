@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T00:58:12.271Z",
+  "updated_at": "2026-12-02T14:03:19Z",
   "reports": [
+    {
+      "id": "2026-12-02-premarket",
+      "date": "2026-12-02",
+      "category": "premarket",
+      "title": "2026-12-02 美股半导体盘前预警｜美满与光通信承压",
+      "summary": "MRVL盘前跌6.16%、LITE跌5.84%；S-4固定换股比例4.5已核实，互连板块承压。",
+      "archive_status": "partial",
+      "url": "reports/2026/12/2026-12-02-premarket.html",
+      "updated_at": "2026-12-02T14:03:19Z"
+    },
     {
       "id": "2026-12-02-global",
       "date": "2026-12-02",
