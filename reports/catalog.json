@@ -1,7 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T14:03:19Z",
+  "updated_at": "2026-12-03T01:00:56.936Z",
   "reports": [
+    {
+      "id": "2026-12-03-global",
+      "date": "2026-12-03",
+      "category": "global",
+      "title": "2026-12-03 每日全球新闻早报",
+      "summary": "巴菲特逝世消息、美国私人就业、美股分化、AI监管、富时A50调整与游泳世界纪录。",
+      "archive_status": "partial",
+      "url": "reports/2026/12/2026-12-03-global.html",
+      "updated_at": "2026-12-03T01:00:56.936Z"
+    },
     {
       "id": "2026-12-02-premarket",
       "date": "2026-12-02",
